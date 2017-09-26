@@ -1,0 +1,15 @@
+Welcome to the TP-N-3 wiki!
+
+#Diagrama de clases
+Esta es la versión 4, del 26/9/2017. Actualizar esta wiki cada vez que hagamos una nueva.
+![](https://github.com/Team-By-Default/TP-N-3/blob/master/Class%20Diagram4.jpg)
+
+#Checklist
+Cosas para hacer durante todo el desarrollo
+[x] Diagrama de clases
+[ ] Complejidad computacional
+[ ] Javadocs
+[ ] Tests con JUnit
+[ ] Métricas en Loom
+
+Sientanse libres de agregar mas cosas pendientes, asignarse las que van a hacer y tildarlas cuando estén.
