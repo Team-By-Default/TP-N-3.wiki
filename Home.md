@@ -13,4 +13,15 @@ Cosas para hacer durante todo el desarrollo
 - [ ] Tests con JUnit
 - [ ] Métricas en Loom
 
+Clases para codificar
+- [ ] Unidad
+- [ ] Arquero
+- [ ] Caballero
+- [ ] Lancero
+- [ ] Soldado
+- [ ] UnidadConItem
+- [ ] UnidadConCapa
+- [ ] UnidadConEscudo
+- [ ] UnidadConPunial
+
 Sientanse libres de agregar mas cosas pendientes, asignarse las que van a hacer y tildarlas cuando estén.
