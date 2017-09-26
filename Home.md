@@ -7,10 +7,10 @@ Esta es la versión 4, del 26/9/2017. Actualizar esta wiki cada vez que hagamos 
 
 ## Checklist
 Cosas para hacer durante todo el desarrollo
-[x] Diagrama de clases
-[ ] Complejidad computacional
-[ ] Javadocs
-[ ] Tests con JUnit
-[ ] Métricas en Loom
+- [x] Diagrama de clases
+- [ ] Complejidad computacional
+- [ ] Javadocs
+- [ ] Tests con JUnit
+- [ ] Métricas en Loom
 
 Sientanse libres de agregar mas cosas pendientes, asignarse las que van a hacer y tildarlas cuando estén.
