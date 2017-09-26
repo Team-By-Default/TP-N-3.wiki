@@ -1,10 +1,11 @@
-Welcome to the TP-N-3 wiki!
+# Welcome to the TP-N-3 wiki!
+Consigna: https://drive.google.com/file/d/0B38uL0uV0gUZRjBFR2FXVVE5eVU/view
 
-#Diagrama de clases
+## Diagrama de clases
 Esta es la versión 4, del 26/9/2017. Actualizar esta wiki cada vez que hagamos una nueva.
 ![](https://github.com/Team-By-Default/TP-N-3/blob/master/Class%20Diagram4.jpg)
 
-#Checklist
+## Checklist
 Cosas para hacer durante todo el desarrollo
 [x] Diagrama de clases
 [ ] Complejidad computacional
