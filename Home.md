@@ -7,21 +7,21 @@ Esta es la versión 5, del 26/9/2017. Actualizar esta wiki cada vez que hagamos 
 
 ## Checklist
 Cosas para hacer durante todo el desarrollo
-- [x] Diagrama de clases
+- [ ] Diagrama de clases (Falta actualizar)
 - [ ] Complejidad computacional
-- [ ] Javadocs
+- [ ] Javadocs (Falta Arquero)
 - [ ] Tests con JUnit
-- [ ] Métricas en Loom
+- [ ] Métricas en Loom (Conforme avancemos)
 
 Clases para codificar
-- [ ] Unidad
+- [X] Unidad
 - [ ] Arquero
-- [ ] Caballero
-- [ ] Lancero
-- [ ] Soldado
-- [ ] UnidadConItem
-- [ ] UnidadConCapa
-- [ ] UnidadConEscudo
-- [ ] UnidadConPunial
+- [X] Caballero
+- [X] Lancero
+- [X] Soldado
+- [X] UnidadConItem
+- [X] UnidadConCapa
+- [X] UnidadConEscudo
+- [X] UnidadConPunial
 
 Sientanse libres de agregar mas cosas pendientes, asignarse las que van a hacer y tildarlas cuando estén.
